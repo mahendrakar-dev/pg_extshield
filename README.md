@@ -13,6 +13,15 @@ installed to use it.
 version-specific `.control` files and SQL filenames. Rules and report formats
 may change.
 
+## Project direction
+
+The broader goal is security, ABI drift, and cloud-readiness auditing for
+PostgreSQL extensions. The current scanner implements only the control-file and
+script-filename checks described below.
+
+See [The idea behind pg_extshield](DESIGN.md) for what works today and the areas
+to explore next.
+
 ## Installation
 
 Requires a recent stable Rust toolchain and Cargo. From the project folder:
